@@ -1,33 +1,13 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+  <img src="./assets/header-light.svg" width="100%" alt="Yasin Sığırcı, senior SAP ABAP and Fiori developer. An ABAP OData method selects his skills and a Fiori list shows the result: ABAP, Ariba, Fiori / SAPUI5 and OData for the day job, BTP with CAP, Flutter, Node.js and React as learning.">
+</picture>
 
-## Hi,I'm Yasin.  👋
+Hi, I'm Yasin 👋 I've spent 7+ years building on SAP, from the ABAP behind an OData service to the Fiori screen people work in.
 
-### I'm a SAP ABAP Developer!
+- **Back end:** ABAP, OData and SAP Gateway, BAPIs, BAdIs and enhancements, SQL
+- **Front end:** Fiori, SAPUI5, Fiori Launchpad, JavaScript, HTML, CSS
+- **Integration:** SAP Ariba
+- **Learning now:** SAP BTP with CAP, React, Next.js, Node.js, Flutter
 
-Here are some ideas to get you started:
-
-- 🌱 I’m currently learning ABAP and Fiori  
-- 💬 Ask me about Anything 
-- 😄 Pronouns: he/him
-- ⚡ Fun fact: I'm growing flowers and seedlings!
-
-<hr>
-<a href="https://www.linkedin.com/in/yasinsgrc/">
-  <img align="center" alt="Yasin's LinkedIn" width="22px" src="https://raw.githubusercontent.com/peterthehan/peterthehan/master/assets/linkedin.svg" />
-</a>
-<hr>
-
-[linkedin]: https://linkedin.com/in/yasinsgrc
-
- <img align="center" alt="GIF" src="https://github.com/abhisheknaiidu/abhisheknaiidu/blob/master/code.gif?raw=true" width="500" height="320" />
- <hr>
-**Languages and Tools:**  
-<br>
-
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/html/html.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/css/css.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/bootstrap/bootstrap.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/react/react.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/nodejs/nodejs.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/git/git.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/sql/sql.png"></code>
+Ask me about anything: [yasinsigirci.com.tr](https://yasinsigirci.com.tr) or [LinkedIn](https://www.linkedin.com/in/yasinsgrc/).
